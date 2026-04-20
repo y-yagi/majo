@@ -112,7 +112,7 @@ allocation_info_memsize(VALUE self) {
 }
 
 void
-majo_init_allocation_info() {
+majo_init_allocation_info(void) {
   rb_cMajo_AllocationInfo = rb_define_class_under(rb_mMajo, "AllocationInfo", rb_cObject);
   rb_define_alloc_func(rb_cMajo_AllocationInfo, allocation_info_alloc);
 

@@ -59,7 +59,7 @@ static VALUE result_alloc(VALUE klass) {
 }
 
 VALUE
-majo_new_result() {
+majo_new_result(void) {
   return rb_class_new_instance(0, NULL, rb_cMajo_Result);
 }
 
@@ -113,7 +113,7 @@ majo_result_store_retained_object(VALUE self, VALUE obj) {
 }
 
 void
-majo_init_result() {
+majo_init_result(void) {
   rb_cMajo_Result = rb_define_class_under(rb_mMajo, "Result", rb_cObject);
   rb_define_alloc_func(rb_cMajo_Result, result_alloc);
 

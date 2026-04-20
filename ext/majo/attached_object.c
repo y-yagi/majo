@@ -14,13 +14,13 @@ majo_attached_object(VALUE klass) {
 }
 
 void
-majo_init_attached_object() {
+majo_init_attached_object(void) {
   id_attached = rb_intern_const("__attached__");
 }
 
 #else
 
 void
-majo_init_attached_object() {}
+majo_init_attached_object(void) {}
 
 #endif
